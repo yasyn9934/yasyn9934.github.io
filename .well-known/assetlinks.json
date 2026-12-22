@@ -1,8 +1,12 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.newApp.newApp",
-    "sha256_cert_fingerprints": ["85069b4fc2e0eeef4020b5c234b20d3d587dca4e86fe2bcdec8f134818356641"]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.newApp.newApp",
+      "sha256_cert_fingerprints": [
+        "D3:A7:E9:A0:36:EC:5B:9B:45:98:C9:2C:0D:DD:F1:5E:F6:A1:F7:1A:33:45:7C:AF:E1:E0:84:99:14:25:A8:90"
+      ]
+    }
   }
-}]
+]
