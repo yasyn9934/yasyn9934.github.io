@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.newApp.newApp",
-    "sha256_cert_fingerprints": ["PUT:YOUR:SHA256:FINGERPRINT:HERE"]
+    "sha256_cert_fingerprints": ["85069b4fc2e0eeef4020b5c234b20d3d587dca4e86fe2bcdec8f134818356641"]
   }
 }]
